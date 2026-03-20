@@ -1,0 +1,102 @@
+body{
+    display: flex;
+    margin: 0dvh;
+    padding: 0dvh;
+    height: 100dvh;
+    background-image: linear-gradient(to top, red, blue);
+    box-sizing: border-box;
+    flex-direction: column;
+}
+
+ul a {
+    display: flex;
+    justify-content: space-around;
+    padding-left: 18dvh;
+    padding-right: 15dvh;
+    text-decoration: none;
+    background-image: linear-gradient(to right, rgb(0, 213, 237), rgb(255, 119, 0));
+    border: 0.5dvh solid red;
+}
+
+ul {
+
+    margin-top: 0dvh;
+    display: flex;
+    list-style: none;
+    font-size: 5dvh;
+}
+
+ul a:hover {
+    color: red;
+    text-decoration: underline 6px;
+}
+footer{
+        padding: 2dvh;
+        text-align: center;
+        margin-top: auto;
+        background-image: linear-gradient(to right, rgb(0, 213, 237), rgb(255, 119, 0));
+}
+h1 {
+    padding: 1dvh;
+    font-size: 5dvh;
+    text-align: center;
+
+}
+.github img{
+    height: 20dvh;
+    width: 20dvh;
+}
+.github{
+    display: flex;
+    padding: 15dvh 20dvh 0dvh 50dvh;
+    text-decoration: none;
+    color: black;
+}
+.github a{
+    padding: 2dvh;
+    text-decoration: none;
+    color: black;
+}
+.whatsapp img{
+    height: 30dvh;
+    width: 30dvh;
+}
+.whatsapp{
+    display: flex;
+    margin-left: 45dvh;
+    margin-top: 5dvh;
+}
+.whatsapp h1{
+    font-size: 4dvh;
+    text-decoration: none;
+    padding: 10dvh 0dvh 3dvh 3dvh;
+    margin-left: -13dvh;
+    margin-top: 0dvh;
+    color: black;
+}
+.inicio{
+    padding: 10dvh;
+    margin-top: -5dvh;
+    font-size: 7dvh;
+    text-align: left;
+}
+.brilho{
+    font-weight: bold;
+    line-height:7dvh;
+    margin-left: 10dvh;
+    margin-right: 10dvh;
+    padding: -3dvh -5dvh -3dvh -5dvh;
+    color: rgb(0, 0, 0);
+}
+.sobre{
+    text-align: none;
+}
+.sobre img{
+    height: 30dvh;
+    width: 30dvh;
+    border: solid 1dvh black;
+    border-radius: 70%;
+    display: flex;
+    justify-content: flex-end;
+}
+    
